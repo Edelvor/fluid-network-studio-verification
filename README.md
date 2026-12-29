@@ -13,8 +13,6 @@ discussion of every deviation, is on Zenodo.
 - **Report and data on Zenodo:** https://doi.org/10.5281/zenodo.22080506 (all versions)
 - **Interactive version, solved live:** https://www.fluidnetworkstudio.com/verification
 
-The Zenodo record still holds version 1.0, with 31 cases. Version 1.2 follows there.
-
 ## The case table
 
 `fluid-network-studio-verification-cases.csv` has one row per case:

@@ -15,6 +15,9 @@ identifiers:
     value: "10.5281/zenodo.22080506"
     description: "All versions on Zenodo"
   - type: doi
+    value: "10.5281/zenodo.25735363"
+    description: "Version 1.2"
+  - type: doi
     value: "10.5281/zenodo.22080507"
     description: "Version 1.0"
 url: "https://www.fluidnetworkstudio.com/verification"
